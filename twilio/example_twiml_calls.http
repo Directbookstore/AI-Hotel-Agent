@@ -1,0 +1,23 @@
+### Ping health
+GET http://localhost:8000/healthz
+
+### Simulate SMS webhook
+POST http://localhost:8000/sms
+Content-Type: application/x-www-form-urlencoded
+
+Body=Check availability for 2 guests on 2025-10-05&From=+15550001111
+
+### Continue conversation
+POST http://localhost:8000/sms
+Content-Type: application/x-www-form-urlencoded
+
+Body=Book Deluxe for John Doe&From=+15550001111
+
+### Simulate voice greet
+POST http://localhost:8000/voice
+
+### Simulate voice gather
+POST http://localhost:8000/voice/gather
+Content-Type: application/x-www-form-urlencoded
+
+SpeechResult=I want to book a room&From=+15550001111

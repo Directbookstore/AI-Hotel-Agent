@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+.env.local
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Byte-compiled / cache
+*.egg-info/
+
+# Misc
+.DS_Store
+.ngrok2/
+.ngrok/
