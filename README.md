@@ -27,7 +27,7 @@ Copy and edit:
 cp .env.example .env
 ```
 Key vars:
-- `MODE=mock` (works without keys). Switch to `gemini` later.
+- `MODE=mock` (works without keys). Switch to `gemini` of `groq` but in this project i use groq 
 - `PORT=8000`
 - `USE_REDIS=false` (set `true` + `REDIS_URL` to enable Redis sessions)
 
